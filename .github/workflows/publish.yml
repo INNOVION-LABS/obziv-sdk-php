@@ -1,0 +1,21 @@
+name: CI & Validate PHP SDK
+
+on:
+  push:
+    branches: ["main"]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+      - name: Validate composer.json & PHP syntax
+        run: |
+          composer validate
+          find src -name "*.php" -print0 | xargs -0 -n1 php -l

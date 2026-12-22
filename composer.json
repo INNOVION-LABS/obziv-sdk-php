@@ -1,0 +1,25 @@
+{
+  "name": "obziv/obziv-php",
+  "description": "Official PHP & Laravel SDK for Obziv observability, distributed tracing, and AI monitoring",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://docs.obziv.com/sdks/php",
+  "support": {
+    "issues": "https://github.com/INNOVION-LABS/obziv-sdk-php/issues",
+    "source": "https://github.com/INNOVION-LABS/obziv-sdk-php"
+  },
+  "authors": [
+    {
+      "name": "Obziv",
+      "email": "dev@obziv.com"
+    }
+  ],
+  "require": {
+    "php": ">=8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "Obziv\\": "src/"
+    }
+  }
+}

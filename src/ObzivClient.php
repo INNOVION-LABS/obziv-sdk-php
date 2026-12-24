@@ -6,7 +6,7 @@ namespace Obziv;
 
 final class ObzivClient
 {
-    public const VERSION = '0.1.0';
+    public const VERSION = '0.1.1';
     public const DEFAULT_INGEST_URL = 'https://ingest.obziv.com';
     public const DEFAULT_IGNORE_PATHS = [
         '/health', '/health/', '/healthz', '/healthz/',
